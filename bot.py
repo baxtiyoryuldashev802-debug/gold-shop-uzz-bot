@@ -2,12 +2,14 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import os
 
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.types import ErrorEvent
+from aiohttp import web
 
 from admin import (
     owner_catalog_router,
@@ -28,6 +30,20 @@ from handlers import (
 from middlewares import ContextMiddleware
 from services import Translator
 from utils import setup_logging
+
+
+async def start_web() -> None:
+    """Open a port so that Render treats the service as healthy."""
+
+    async def health(request: web.Request) -> web.Response:
+        return web.Response(text="OK")
+
+    app = web.Application()
+    app.router.add_get("/", health)
+    runner = web.AppRunner(app)
+    await runner.setup()
+    port = int(os.getenv("PORT", "10000"))
+    await web.TCPSite(runner, "0.0.0.0", port).start()
 
 
 async def main() -> None:
@@ -80,6 +96,7 @@ async def main() -> None:
 
     logger.info("GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...")
     try:
+        await start_web()
         await dp.start_polling(bot)
     finally:
         await engine.dispose()
