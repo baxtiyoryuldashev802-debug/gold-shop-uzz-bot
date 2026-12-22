@@ -1,0 +1,2112 @@
+2026-12-22 13:25:32 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 13:25:32 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 13:25:36 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 13:25:49 | INFO     | aiogram.event | Update id=556676380 is handled. Duration 531 ms by bot id=9276728383
+2026-12-22 13:26:02 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:26:02 | INFO     | aiogram.event | Update id=556676381 is handled. Duration 14 ms by bot id=9276728383
+2026-12-22 13:26:07 | INFO     | aiogram.event | Update id=556676382 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 13:26:25 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:26:25 | INFO     | aiogram.event | Update id=556676383 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:26:28 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:26:28 | INFO     | aiogram.event | Update id=556676384 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:26:40 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:26:40 | INFO     | aiogram.event | Update id=556676385 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:26:54 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:26:54 | INFO     | aiogram.event | Update id=556676386 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:26:56 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:26:56 | INFO     | aiogram.event | Update id=556676387 is handled. Duration 15 ms by bot id=9276728383
+2026-12-22 13:27:03 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:27:03 | INFO     | aiogram.event | Update id=556676388 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:27:04 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:27:04 | INFO     | aiogram.event | Update id=556676389 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:27:06 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:27:06 | INFO     | aiogram.event | Update id=556676390 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:27:06 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:27:06 | INFO     | aiogram.event | Update id=556676391 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:28:30 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:28:30 | INFO     | aiogram.event | Update id=556676392 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:30:19 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 13:30:19 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 13:30:19 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 13:30:47 | INFO     | aiogram.event | Update id=556676393 is handled. Duration 360 ms by bot id=9276728383
+2026-12-22 13:31:27 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 13:31:27 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9276728383)
+2026-12-22 13:31:38 | INFO     | aiogram.dispatcher | Connection established (tryings = 1, bot id = 9276728383)
+2026-12-22 13:32:11 | INFO     | aiogram.event | Update id=556676394 is handled. Duration 485 ms by bot id=9276728383
+2026-12-22 13:32:13 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:32:13 | INFO     | aiogram.event | Update id=556676395 is handled. Duration 14 ms by bot id=9276728383
+2026-12-22 13:34:52 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:52 | INFO     | aiogram.event | Update id=556676396 is handled. Duration 15 ms by bot id=9276728383
+2026-12-22 13:34:55 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:55 | INFO     | aiogram.event | Update id=556676397 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:34:55 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:55 | INFO     | aiogram.event | Update id=556676398 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:34:56 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:56 | INFO     | aiogram.event | Update id=556676399 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:34:56 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:56 | INFO     | aiogram.event | Update id=556676400 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:34:57 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:57 | INFO     | aiogram.event | Update id=556676401 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:34:58 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:58 | INFO     | aiogram.event | Update id=556676402 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:34:58 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:58 | INFO     | aiogram.event | Update id=556676403 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:34:59 | ERROR    | gold_shop.errors | Unhandled error during update processing: <lambda>() missing 1 required positional argument: 'translator'
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 118, in trigger
+    result, data = await handler.check(event, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 138, in check
+    check = await event_filter.call(*args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 107, in call
+    result = await super().call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 77, in call
+    return await asyncio.to_thread(wrapped)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: <lambda>() missing 1 required positional argument: 'translator'
+2026-12-22 13:34:59 | INFO     | aiogram.event | Update id=556676404 is handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:36:24 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 13:36:24 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 13:36:25 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 13:36:56 | INFO     | aiogram.event | Update id=556676405 is handled. Duration 547 ms by bot id=9276728383
+2026-12-22 13:37:00 | INFO     | aiogram.event | Update id=556676406 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 13:37:07 | INFO     | aiogram.event | Update id=556676407 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 13:37:10 | INFO     | aiogram.event | Update id=556676408 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 13:37:17 | INFO     | aiogram.event | Update id=556676409 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 13:37:22 | INFO     | aiogram.event | Update id=556676410 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 13:37:25 | INFO     | aiogram.event | Update id=556676411 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 13:37:34 | INFO     | aiogram.event | Update id=556676412 is handled. Duration 139 ms by bot id=9276728383
+2026-12-22 13:37:36 | INFO     | aiogram.event | Update id=556676413 is handled. Duration 1250 ms by bot id=9276728383
+2026-12-22 13:37:39 | INFO     | aiogram.event | Update id=556676414 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 13:38:42 | INFO     | aiogram.event | Update id=556676415 is handled. Duration 828 ms by bot id=9276728383
+2026-12-22 13:38:43 | INFO     | aiogram.event | Update id=556676416 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 13:38:46 | INFO     | aiogram.event | Update id=556676417 is handled. Duration 280 ms by bot id=9276728383
+2026-12-22 13:38:47 | INFO     | aiogram.event | Update id=556676418 is handled. Duration 234 ms by bot id=9276728383
+2026-12-22 13:38:48 | INFO     | aiogram.event | Update id=556676419 is handled. Duration 280 ms by bot id=9276728383
+2026-12-22 13:38:56 | INFO     | aiogram.event | Update id=556676420 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 13:38:56 | INFO     | aiogram.event | Update id=556676421 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 13:38:58 | INFO     | aiogram.event | Update id=556676422 is handled. Duration 390 ms by bot id=9276728383
+2026-12-22 13:38:59 | INFO     | aiogram.event | Update id=556676423 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 13:39:04 | INFO     | aiogram.event | Update id=556676424 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 13:39:06 | INFO     | aiogram.event | Update id=556676425 is handled. Duration 359 ms by bot id=9276728383
+2026-12-22 13:39:10 | INFO     | aiogram.event | Update id=556676426 is handled. Duration 436 ms by bot id=9276728383
+2026-12-22 13:39:15 | INFO     | aiogram.event | Update id=556676427 is handled. Duration 280 ms by bot id=9276728383
+2026-12-22 13:39:35 | INFO     | aiogram.event | Update id=556676428 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 13:39:43 | INFO     | aiogram.event | Update id=556676429 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 13:39:47 | INFO     | aiogram.event | Update id=556676430 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 13:40:04 | INFO     | aiogram.event | Update id=556676431 is not handled. Duration 14 ms by bot id=9276728383
+2026-12-22 13:40:18 | INFO     | aiogram.event | Update id=556676432 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 13:40:21 | INFO     | aiogram.event | Update id=556676433 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 13:40:22 | ERROR    | gold_shop.errors | Unhandled error during update processing: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\middlewares\db_auth.py", line 90, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\handlers\start.py", line 70, in cb_change_language
+    await callback.message.edit_text(
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 13:40:22 | INFO     | aiogram.event | Update id=556676434 is handled. Duration 125 ms by bot id=9276728383
+2026-12-22 13:41:02 | INFO     | aiogram.event | Update id=556676435 is handled. Duration 375 ms by bot id=9276728383
+2026-12-22 13:41:04 | INFO     | aiogram.event | Update id=556676436 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 13:41:17 | INFO     | aiogram.event | Update id=556676437 is handled. Duration 313 ms by bot id=9276728383
+2026-12-22 13:41:21 | INFO     | aiogram.event | Update id=556676438 is handled. Duration 266 ms by bot id=9276728383
+2026-12-22 13:41:23 | INFO     | aiogram.event | Update id=556676439 is handled. Duration 561 ms by bot id=9276728383
+2026-12-22 13:41:25 | INFO     | aiogram.event | Update id=556676440 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 13:41:43 | INFO     | aiogram.event | Update id=556676441 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 13:41:53 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 13:41:53 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9276728383)
+2026-12-22 13:42:04 | INFO     | aiogram.dispatcher | Connection established (tryings = 1, bot id = 9276728383)
+2026-12-22 13:44:18 | INFO     | aiogram.event | Update id=556676442 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 13:44:20 | INFO     | aiogram.event | Update id=556676443 is handled. Duration 375 ms by bot id=9276728383
+2026-12-22 13:44:32 | INFO     | aiogram.event | Update id=556676444 is handled. Duration 203 ms by bot id=9276728383
+2026-12-22 13:44:36 | INFO     | aiogram.event | Update id=556676445 is handled. Duration 796 ms by bot id=9276728383
+2026-12-22 13:44:43 | INFO     | aiogram.event | Update id=556676446 is handled. Duration 203 ms by bot id=9276728383
+2026-12-22 13:44:44 | INFO     | aiogram.event | Update id=556676447 is handled. Duration 280 ms by bot id=9276728383
+2026-12-22 13:44:49 | INFO     | aiogram.event | Update id=556676448 is handled. Duration 390 ms by bot id=9276728383
+2026-12-22 13:46:08 | INFO     | aiogram.event | Update id=556676449 is handled. Duration 468 ms by bot id=9276728383
+2026-12-22 13:46:24 | INFO     | aiogram.event | Update id=556676450 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 13:47:05 | INFO     | aiogram.event | Update id=556676451 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 13:47:48 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 13:47:48 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 13:47:48 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 13:47:58 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 13:47:58 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9276728383)
+2026-12-22 13:47:59 | INFO     | aiogram.event | Update id=556676452 is handled. Duration 485 ms by bot id=9276728383
+2026-12-22 13:48:01 | INFO     | aiogram.dispatcher | Connection established (tryings = 1, bot id = 9276728383)
+2026-12-22 13:48:01 | INFO     | aiogram.event | Update id=556676453 is handled. Duration 500 ms by bot id=9276728383
+2026-12-22 13:48:05 | INFO     | aiogram.event | Update id=556676454 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 13:48:11 | INFO     | aiogram.event | Update id=556676455 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 13:48:21 | INFO     | aiogram.event | Update id=556676456 is handled. Duration 139 ms by bot id=9276728383
+2026-12-22 13:48:26 | INFO     | aiogram.event | Update id=556676457 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 13:48:29 | INFO     | aiogram.event | Update id=556676458 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 13:48:34 | INFO     | aiogram.event | Update id=556676459 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 13:48:39 | INFO     | aiogram.event | Update id=556676460 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 13:48:52 | INFO     | aiogram.event | Update id=556676461 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 13:49:44 | INFO     | aiogram.event | Update id=556676462 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 13:50:16 | INFO     | aiogram.event | Update id=556676463 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 13:50:42 | INFO     | aiogram.event | Update id=556676464 is handled. Duration 280 ms by bot id=9276728383
+2026-12-22 13:50:48 | INFO     | aiogram.event | Update id=556676465 is handled. Duration 140 ms by bot id=9276728383
+2026-12-22 13:50:54 | ERROR    | gold_shop.errors | Unhandled error during update processing: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\middlewares\db_auth.py", line 90, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\admin\catalog_admin.py", line 159, in msg_pkg_edit_price_save
+    await message.answer(
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 13:50:54 | INFO     | aiogram.event | Update id=556676466 is handled. Duration 140 ms by bot id=9276728383
+2026-12-22 13:51:05 | INFO     | aiogram.event | Update id=556676467 is not handled. Duration 0 ms by bot id=9276728383
+2026-12-22 13:51:10 | INFO     | aiogram.event | Update id=556676468 is handled. Duration 702 ms by bot id=9276728383
+2026-12-22 13:51:14 | INFO     | aiogram.event | Update id=556676469 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 13:51:20 | INFO     | aiogram.event | Update id=556676470 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 13:53:41 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 121] Превышен таймаут семафора
+2026-12-22 13:53:41 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9276728383)
+2026-12-22 13:54:03 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-22 13:54:03 | WARNING  | aiogram.dispatcher | Sleep for 1.177922 seconds and try again... (tryings = 1, bot id = 9276728383)
+2026-12-22 13:54:26 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-22 13:54:26 | WARNING  | aiogram.dispatcher | Sleep for 1.656787 seconds and try again... (tryings = 2, bot id = 9276728383)
+2026-12-22 13:54:48 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-22 13:54:48 | WARNING  | aiogram.dispatcher | Sleep for 2.082928 seconds and try again... (tryings = 3, bot id = 9276728383)
+2026-12-22 13:54:51 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-12-22 13:54:51 | WARNING  | aiogram.dispatcher | Sleep for 2.663198 seconds and try again... (tryings = 4, bot id = 9276728383)
+2026-12-22 13:54:53 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-12-22 13:54:53 | WARNING  | aiogram.dispatcher | Sleep for 3.318529 seconds and try again... (tryings = 5, bot id = 9276728383)
+2026-12-22 13:54:57 | INFO     | aiogram.dispatcher | Connection established (tryings = 6, bot id = 9276728383)
+2026-12-22 13:54:57 | INFO     | aiogram.event | Update id=556676471 is handled. Duration 375 ms by bot id=9276728383
+2026-12-22 13:54:57 | INFO     | aiogram.event | Update id=556676472 is handled. Duration 547 ms by bot id=9276728383
+2026-12-22 13:55:45 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 13:55:45 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 13:55:48 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 13:56:08 | INFO     | aiogram.event | Update id=556676473 is handled. Duration 485 ms by bot id=9276728383
+2026-12-22 13:56:11 | INFO     | aiogram.event | Update id=556676474 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 13:56:14 | INFO     | aiogram.event | Update id=556676475 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 13:56:16 | INFO     | aiogram.event | Update id=556676476 is handled. Duration 359 ms by bot id=9276728383
+2026-12-22 13:56:22 | INFO     | aiogram.event | Update id=556676477 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 13:56:32 | INFO     | aiogram.event | Update id=556676478 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:01:27 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 14:01:27 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9276728383)
+2026-12-22 14:01:38 | INFO     | aiogram.dispatcher | Connection established (tryings = 1, bot id = 9276728383)
+2026-12-22 14:08:28 | INFO     | aiogram.event | Update id=556676479 is handled. Duration 547 ms by bot id=9276728383
+2026-12-22 14:08:54 | INFO     | aiogram.event | Update id=556676480 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 14:09:14 | INFO     | aiogram.event | Update id=556676481 is handled. Duration 313 ms by bot id=9276728383
+2026-12-22 14:09:21 | ERROR    | gold_shop.errors | Unhandled error during update processing: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\middlewares\db_auth.py", line 90, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\admin\orders_payments.py", line 292, in cb_pm_list
+    await callback.answer()
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 14:09:21 | INFO     | aiogram.event | Update id=556676482 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:12:02 | INFO     | aiogram.event | Update id=556676483 is handled. Duration 390 ms by bot id=9276728383
+2026-12-22 14:12:05 | INFO     | aiogram.event | Update id=556676484 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 14:12:09 | INFO     | aiogram.event | Update id=556676485 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:12:11 | INFO     | aiogram.event | Update id=556676486 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 14:12:19 | INFO     | aiogram.event | Update id=556676487 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:12:20 | INFO     | aiogram.event | Update id=556676488 is handled. Duration 328 ms by bot id=9276728383
+2026-12-22 14:12:22 | INFO     | aiogram.event | Update id=556676489 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:12:26 | INFO     | aiogram.event | Update id=556676490 is handled. Duration 313 ms by bot id=9276728383
+2026-12-22 14:12:28 | INFO     | aiogram.event | Update id=556676491 is handled. Duration 406 ms by bot id=9276728383
+2026-12-22 14:12:31 | INFO     | aiogram.event | Update id=556676492 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 14:12:32 | INFO     | aiogram.event | Update id=556676493 is handled. Duration 219 ms by bot id=9276728383
+2026-12-22 14:12:34 | INFO     | aiogram.event | Update id=556676494 is handled. Duration 655 ms by bot id=9276728383
+2026-12-22 14:12:37 | INFO     | aiogram.event | Update id=556676495 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:12:38 | INFO     | aiogram.event | Update id=556676496 is handled. Duration 328 ms by bot id=9276728383
+2026-12-22 14:12:46 | INFO     | aiogram.event | Update id=556676497 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:12:53 | INFO     | aiogram.event | Update id=556676498 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:13:12 | INFO     | aiogram.event | Update id=556676499 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 14:13:15 | INFO     | aiogram.event | Update id=556676500 is handled. Duration 389 ms by bot id=9276728383
+2026-12-22 14:13:26 | INFO     | aiogram.event | Update id=556676501 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 14:13:33 | INFO     | aiogram.event | Update id=556676502 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 14:13:35 | INFO     | aiogram.event | Update id=556676503 is handled. Duration 140 ms by bot id=9276728383
+2026-12-22 14:13:38 | INFO     | aiogram.event | Update id=556676504 is handled. Duration 405 ms by bot id=9276728383
+2026-12-22 14:13:43 | INFO     | aiogram.event | Update id=556676505 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:13:46 | INFO     | aiogram.event | Update id=556676506 is handled. Duration 375 ms by bot id=9276728383
+2026-12-22 14:13:47 | INFO     | aiogram.event | Update id=556676507 is handled. Duration 313 ms by bot id=9276728383
+2026-12-22 14:13:49 | INFO     | aiogram.event | Update id=556676508 is handled. Duration 359 ms by bot id=9276728383
+2026-12-22 14:13:51 | INFO     | aiogram.event | Update id=556676509 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:13:52 | INFO     | aiogram.event | Update id=556676510 is handled. Duration 375 ms by bot id=9276728383
+2026-12-22 14:13:53 | INFO     | aiogram.event | Update id=556676511 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:13:55 | INFO     | aiogram.event | Update id=556676512 is handled. Duration 359 ms by bot id=9276728383
+2026-12-22 14:13:56 | INFO     | aiogram.event | Update id=556676513 is handled. Duration 452 ms by bot id=9276728383
+2026-12-22 14:13:57 | INFO     | aiogram.event | Update id=556676514 is handled. Duration 313 ms by bot id=9276728383
+2026-12-22 14:14:00 | INFO     | aiogram.event | Update id=556676515 is handled. Duration 438 ms by bot id=9276728383
+2026-12-22 14:14:04 | INFO     | aiogram.event | Update id=556676516 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 14:14:15 | INFO     | aiogram.event | Update id=556676517 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:14:20 | INFO     | aiogram.event | Update id=556676518 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:14:25 | INFO     | aiogram.event | Update id=556676519 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:14:26 | INFO     | aiogram.event | Update id=556676520 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 14:14:36 | INFO     | aiogram.event | Update id=556676521 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 14:14:37 | INFO     | aiogram.event | Update id=556676522 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:14:38 | INFO     | aiogram.event | Update id=556676523 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 14:14:39 | INFO     | aiogram.event | Update id=556676524 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:14:41 | INFO     | aiogram.event | Update id=556676525 is handled. Duration 390 ms by bot id=9276728383
+2026-12-22 14:14:44 | INFO     | aiogram.event | Update id=556676526 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 14:14:48 | INFO     | aiogram.event | Update id=556676527 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:14:50 | INFO     | aiogram.event | Update id=556676528 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:14:53 | INFO     | aiogram.event | Update id=556676529 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 14:14:55 | INFO     | aiogram.event | Update id=556676530 is handled. Duration 280 ms by bot id=9276728383
+2026-12-22 14:14:56 | INFO     | aiogram.event | Update id=556676531 is handled. Duration 328 ms by bot id=9276728383
+2026-12-22 14:14:59 | INFO     | aiogram.event | Update id=556676532 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 14:15:06 | INFO     | aiogram.event | Update id=556676533 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:15:08 | INFO     | aiogram.event | Update id=556676534 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:15:13 | INFO     | aiogram.event | Update id=556676535 is not handled. Duration 15 ms by bot id=9276728383
+2026-12-22 14:15:21 | INFO     | aiogram.event | Update id=556676536 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:15:22 | INFO     | aiogram.event | Update id=556676537 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 14:15:24 | INFO     | aiogram.event | Update id=556676538 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:16:59 | INFO     | aiogram.event | Update id=556676539 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 14:17:02 | INFO     | aiogram.event | Update id=556676540 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:17:04 | INFO     | aiogram.event | Update id=556676541 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:17:38 | INFO     | aiogram.event | Update id=556676542 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:19:22 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 14:19:22 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 14:19:23 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 14:19:39 | INFO     | aiogram.event | Update id=556676543 is handled. Duration 452 ms by bot id=9276728383
+2026-12-22 14:19:40 | INFO     | aiogram.event | Update id=556676544 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:19:44 | INFO     | aiogram.event | Update id=556676545 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:19:58 | INFO     | aiogram.event | Update id=556676546 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 14:20:00 | INFO     | aiogram.event | Update id=556676547 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:20:06 | INFO     | aiogram.event | Update id=556676548 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 14:20:28 | INFO     | aiogram.event | Update id=556676549 is handled. Duration 203 ms by bot id=9276728383
+2026-12-22 14:20:43 | INFO     | aiogram.event | Update id=556676550 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 14:20:49 | INFO     | aiogram.event | Update id=556676551 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:21:31 | INFO     | aiogram.event | Update id=556676552 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:21:34 | INFO     | aiogram.event | Update id=556676553 is handled. Duration 390 ms by bot id=9276728383
+2026-12-22 14:21:35 | INFO     | aiogram.event | Update id=556676554 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:21:37 | INFO     | aiogram.event | Update id=556676555 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 14:21:42 | INFO     | aiogram.event | Update id=556676556 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:21:57 | INFO     | aiogram.event | Update id=556676557 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 14:23:15 | INFO     | aiogram.event | Update id=556676558 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:23:22 | INFO     | aiogram.event | Update id=556676559 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:23:23 | INFO     | aiogram.event | Update id=556676560 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:23:27 | INFO     | aiogram.event | Update id=556676561 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:23:38 | INFO     | aiogram.event | Update id=556676562 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:23:42 | INFO     | aiogram.event | Update id=556676563 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 14:23:44 | INFO     | aiogram.event | Update id=556676564 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:23:46 | INFO     | aiogram.event | Update id=556676565 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 14:23:48 | INFO     | aiogram.event | Update id=556676566 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 14:23:51 | INFO     | aiogram.event | Update id=556676567 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 14:23:54 | INFO     | aiogram.event | Update id=556676568 is handled. Duration 328 ms by bot id=9276728383
+2026-12-22 14:23:55 | INFO     | aiogram.event | Update id=556676569 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:23:59 | INFO     | aiogram.event | Update id=556676570 is handled. Duration 311 ms by bot id=9276728383
+2026-12-22 14:24:01 | INFO     | aiogram.event | Update id=556676571 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 14:24:04 | INFO     | aiogram.event | Update id=556676572 is handled. Duration 311 ms by bot id=9276728383
+2026-12-22 14:24:11 | INFO     | aiogram.event | Update id=556676573 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:24:14 | INFO     | aiogram.event | Update id=556676574 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:24:19 | INFO     | aiogram.event | Update id=556676575 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:24:27 | INFO     | aiogram.event | Update id=556676576 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 14:25:42 | INFO     | aiogram.event | Update id=556676577 is handled. Duration 311 ms by bot id=9276728383
+2026-12-22 14:27:57 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 14:27:57 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 14:27:57 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 14:27:57 | INFO     | aiogram.event | Update id=556676578 is not handled. Duration 31 ms by bot id=9276728383
+2026-12-22 14:27:58 | ERROR    | gold_shop.errors | Unhandled error during update processing: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\middlewares\db_auth.py", line 90, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\handlers\info.py", line 139, in cb_leave_review
+    await callback.answer()
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 244, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 130, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-12-22 14:27:58 | INFO     | aiogram.event | Update id=556676579 is handled. Duration 500 ms by bot id=9276728383
+2026-12-22 14:28:11 | INFO     | aiogram.event | Update id=556676580 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:28:28 | INFO     | aiogram.event | Update id=556676581 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 14:28:29 | INFO     | aiogram.event | Update id=556676582 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 14:28:48 | INFO     | aiogram.event | Update id=556676583 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 14:28:55 | INFO     | aiogram.event | Update id=556676584 is handled. Duration 139 ms by bot id=9276728383
+2026-12-22 14:28:55 | INFO     | aiogram.event | Update id=556676585 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:29:01 | INFO     | aiogram.event | Update id=556676586 is handled. Duration 141 ms by bot id=9276728383
+2026-12-22 14:29:01 | INFO     | aiogram.event | Update id=556676587 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:29:02 | INFO     | aiogram.event | Update id=556676588 is handled. Duration 311 ms by bot id=9276728383
+2026-12-22 14:29:16 | INFO     | aiogram.event | Update id=556676589 is handled. Duration 280 ms by bot id=9276728383
+2026-12-22 14:29:19 | INFO     | aiogram.event | Update id=556676590 is handled. Duration 375 ms by bot id=9276728383
+2026-12-22 14:29:23 | INFO     | aiogram.event | Update id=556676591 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 14:36:19 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 14:36:19 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 14:36:19 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 14:36:34 | INFO     | aiogram.event | Update id=556676592 is handled. Duration 561 ms by bot id=9276728383
+2026-12-22 14:36:37 | INFO     | aiogram.event | Update id=556676593 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 14:36:40 | INFO     | aiogram.event | Update id=556676594 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 14:36:41 | INFO     | aiogram.event | Update id=556676595 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 14:36:43 | INFO     | aiogram.event | Update id=556676596 is handled. Duration 360 ms by bot id=9276728383
+2026-12-22 14:36:43 | INFO     | aiogram.event | Update id=556676597 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:36:46 | INFO     | aiogram.event | Update id=556676598 is handled. Duration 625 ms by bot id=9276728383
+2026-12-22 14:36:47 | INFO     | aiogram.event | Update id=556676599 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 14:36:54 | INFO     | aiogram.event | Update id=556676600 is handled. Duration 344 ms by bot id=9276728383
+2026-12-22 14:36:57 | INFO     | aiogram.event | Update id=556676601 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:36:58 | INFO     | aiogram.event | Update id=556676602 is handled. Duration 359 ms by bot id=9276728383
+2026-12-22 14:36:58 | INFO     | aiogram.event | Update id=556676603 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:37:00 | INFO     | aiogram.event | Update id=556676604 is handled. Duration 358 ms by bot id=9276728383
+2026-12-22 14:37:02 | INFO     | aiogram.event | Update id=556676605 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:37:07 | INFO     | aiogram.event | Update id=556676606 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 14:37:22 | INFO     | aiogram.event | Update id=556676607 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:37:24 | INFO     | aiogram.event | Update id=556676608 is handled. Duration 313 ms by bot id=9276728383
+2026-12-22 14:37:26 | INFO     | aiogram.event | Update id=556676609 is handled. Duration 515 ms by bot id=9276728383
+2026-12-22 14:37:31 | INFO     | aiogram.event | Update id=556676610 is handled. Duration 484 ms by bot id=9276728383
+2026-12-22 14:37:45 | INFO     | aiogram.event | Update id=556676611 is handled. Duration 264 ms by bot id=9276728383
+2026-12-22 14:37:48 | INFO     | aiogram.event | Update id=556676612 is handled. Duration 359 ms by bot id=9276728383
+2026-12-22 14:37:56 | INFO     | aiogram.event | Update id=556676613 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:38:12 | INFO     | aiogram.event | Update id=556676614 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:38:14 | INFO     | aiogram.event | Update id=556676615 is handled. Duration 358 ms by bot id=9276728383
+2026-12-22 14:38:16 | INFO     | aiogram.event | Update id=556676616 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:38:19 | INFO     | aiogram.event | Update id=556676617 is handled. Duration 389 ms by bot id=9276728383
+2026-12-22 14:38:45 | INFO     | aiogram.event | Update id=556676618 is handled. Duration 171 ms by bot id=9276728383
+2026-12-22 14:38:53 | INFO     | aiogram.event | Update id=556676619 is handled. Duration 452 ms by bot id=9276728383
+2026-12-22 14:38:58 | INFO     | aiogram.event | Update id=556676620 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 14:39:01 | INFO     | aiogram.event | Update id=556676621 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 14:39:30 | INFO     | aiogram.event | Update id=556676622 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 14:39:32 | INFO     | aiogram.event | Update id=556676623 is handled. Duration 203 ms by bot id=9276728383
+2026-12-22 14:40:02 | ERROR    | gold_shop.errors | Unhandled error during update processing: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\middlewares\db_auth.py", line 90, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\handlers\info.py", line 100, in show_promos
+    await message.answer(text, parse_mode="HTML")
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 14:40:02 | INFO     | aiogram.event | Update id=556676624 is handled. Duration 125 ms by bot id=9276728383
+2026-12-22 14:40:11 | INFO     | aiogram.event | Update id=556676625 is handled. Duration 438 ms by bot id=9276728383
+2026-12-22 14:40:11 | INFO     | aiogram.event | Update id=556676626 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:40:26 | INFO     | aiogram.event | Update id=556676627 is not handled. Duration 15 ms by bot id=9276728383
+2026-12-22 14:40:40 | INFO     | aiogram.event | Update id=556676628 is handled. Duration 203 ms by bot id=9276728383
+2026-12-22 14:40:47 | INFO     | aiogram.event | Update id=556676629 is not handled. Duration 0 ms by bot id=9276728383
+2026-12-22 14:41:01 | INFO     | aiogram.event | Update id=556676630 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 14:41:03 | INFO     | aiogram.event | Update id=556676631 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 14:41:06 | INFO     | aiogram.event | Update id=556676632 is not handled. Duration 0 ms by bot id=9276728383
+2026-12-22 14:41:11 | INFO     | aiogram.event | Update id=556676633 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 14:41:12 | INFO     | aiogram.event | Update id=556676634 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 14:41:13 | INFO     | aiogram.event | Update id=556676635 is handled. Duration 453 ms by bot id=9276728383
+2026-12-22 14:41:34 | INFO     | aiogram.event | Update id=556676636 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 14:41:39 | INFO     | aiogram.event | Update id=556676637 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 14:41:43 | INFO     | aiogram.event | Update id=556676638 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 14:41:45 | INFO     | aiogram.event | Update id=556676639 is handled. Duration 265 ms by bot id=9276728383
+2026-12-22 14:41:49 | INFO     | aiogram.event | Update id=556676640 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 14:41:56 | INFO     | aiogram.event | Update id=556676641 is handled. Duration 202 ms by bot id=9276728383
+2026-12-22 14:41:56 | INFO     | aiogram.event | Update id=556676642 is handled. Duration 514 ms by bot id=9276728383
+2026-12-22 14:41:59 | INFO     | aiogram.event | Update id=556676643 is handled. Duration 359 ms by bot id=9276728383
+2026-12-22 14:42:03 | INFO     | aiogram.event | Update id=556676644 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:42:16 | INFO     | aiogram.event | Update id=556676645 is handled. Duration 188 ms by bot id=9276728383
+2026-12-22 14:45:48 | INFO     | aiogram.event | Update id=556676646 is handled. Duration 219 ms by bot id=9276728383
+2026-12-22 14:46:47 | INFO     | aiogram.event | Update id=556676647 is handled. Duration 312 ms by bot id=9276728383
+2026-12-22 14:47:06 | INFO     | aiogram.event | Update id=556676648 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 14:47:09 | INFO     | aiogram.event | Update id=556676649 is handled. Duration 500 ms by bot id=9276728383
+2026-12-22 14:47:11 | INFO     | aiogram.event | Update id=556676650 is handled. Duration 405 ms by bot id=9276728383
+2026-12-22 14:47:15 | INFO     | aiogram.event | Update id=556676651 is handled. Duration 420 ms by bot id=9276728383
+2026-12-22 14:47:55 | INFO     | aiogram.event | Update id=556676652 is handled. Duration 875 ms by bot id=9276728383
+2026-12-22 14:48:22 | INFO     | aiogram.event | Update id=556676653 is handled. Duration 641 ms by bot id=9276728383
+2026-12-22 14:48:42 | INFO     | aiogram.event | Update id=556676654 is handled. Duration 186 ms by bot id=9276728383
+2026-12-22 15:11:33 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 15:11:33 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 15:11:34 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 15:12:22 | INFO     | aiogram.event | Update id=556676655 is handled. Duration 405 ms by bot id=9276728383
+2026-12-22 15:12:27 | INFO     | aiogram.event | Update id=556676656 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 15:12:31 | INFO     | aiogram.event | Update id=556676657 is handled. Duration 235 ms by bot id=9276728383
+2026-12-22 15:12:34 | INFO     | aiogram.event | Update id=556676658 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 15:12:38 | INFO     | aiogram.event | Update id=556676659 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 15:13:00 | INFO     | aiogram.event | Update id=556676660 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 15:13:03 | INFO     | aiogram.event | Update id=556676661 is handled. Duration 203 ms by bot id=9276728383
+2026-12-22 15:13:08 | INFO     | aiogram.event | Update id=556676662 is handled. Duration 342 ms by bot id=9276728383
+2026-12-22 15:13:09 | INFO     | aiogram.event | Update id=556676663 is handled. Duration 454 ms by bot id=9276728383
+2026-12-22 15:13:14 | INFO     | aiogram.event | Update id=556676664 is handled. Duration 218 ms by bot id=9276728383
+2026-12-22 15:13:16 | INFO     | aiogram.event | Update id=556676665 is handled. Duration 281 ms by bot id=9276728383
+2026-12-22 15:13:19 | INFO     | aiogram.event | Update id=556676666 is handled. Duration 453 ms by bot id=9276728383
+2026-12-22 15:13:23 | INFO     | aiogram.event | Update id=556676667 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 15:13:25 | INFO     | aiogram.event | Update id=556676668 is handled. Duration 313 ms by bot id=9276728383
+2026-12-22 15:13:27 | INFO     | aiogram.event | Update id=556676669 is handled. Duration 344 ms by bot id=9276728383
+2026-12-22 15:13:29 | INFO     | aiogram.event | Update id=556676670 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 15:13:40 | INFO     | aiogram.event | Update id=556676671 is handled. Duration 531 ms by bot id=9276728383
+2026-12-22 15:13:44 | INFO     | aiogram.event | Update id=556676672 is handled. Duration 530 ms by bot id=9276728383
+2026-12-22 15:14:30 | INFO     | aiogram.event | Update id=556676673 is not handled. Duration 16 ms by bot id=9276728383
+2026-12-22 15:19:15 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 15:19:15 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 15:19:17 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 15:19:33 | INFO     | aiogram.event | Update id=556676674 is handled. Duration 375 ms by bot id=9276728383
+2026-12-22 15:19:41 | INFO     | aiogram.event | Update id=556676675 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 15:19:44 | INFO     | aiogram.event | Update id=556676676 is handled. Duration 312 ms by bot id=9276728383
+2026-12-22 15:19:47 | INFO     | aiogram.event | Update id=556676677 is handled. Duration 421 ms by bot id=9276728383
+2026-12-22 15:19:48 | INFO     | aiogram.event | Update id=556676678 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 15:19:52 | INFO     | aiogram.event | Update id=556676679 is handled. Duration 327 ms by bot id=9276728383
+2026-12-22 15:19:58 | INFO     | aiogram.event | Update id=556676680 is handled. Duration 297 ms by bot id=9276728383
+2026-12-22 15:20:05 | INFO     | aiogram.event | Update id=556676681 is handled. Duration 531 ms by bot id=9276728383
+2026-12-22 15:20:12 | INFO     | aiogram.event | Update id=556676682 is handled. Duration 469 ms by bot id=9276728383
+2026-12-22 15:20:31 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 64] Указанное сетевое имя более недоступно
+2026-12-22 15:20:31 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9276728383)
+2026-12-22 15:20:38 | INFO     | aiogram.dispatcher | Connection established (tryings = 1, bot id = 9276728383)
+2026-12-22 15:20:39 | INFO     | aiogram.event | Update id=556676683 is handled. Duration 593 ms by bot id=9276728383
+2026-12-22 15:20:51 | INFO     | aiogram.event | Update id=556676684 is handled. Duration 610 ms by bot id=9276728383
+2026-12-22 15:21:02 | INFO     | aiogram.event | Update id=556676685 is handled. Duration 514 ms by bot id=9276728383
+2026-12-22 15:21:19 | INFO     | aiogram.event | Update id=556676686 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 15:21:29 | INFO     | aiogram.event | Update id=556676687 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 15:21:37 | INFO     | aiogram.event | Update id=556676688 is handled. Duration 452 ms by bot id=9276728383
+2026-12-22 15:21:51 | INFO     | aiogram.event | Update id=556676689 is handled. Duration 264 ms by bot id=9276728383
+2026-12-22 15:21:54 | INFO     | aiogram.event | Update id=556676690 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 15:22:00 | INFO     | aiogram.event | Update id=556676691 is handled. Duration 296 ms by bot id=9276728383
+2026-12-22 15:22:02 | INFO     | aiogram.event | Update id=556676692 is handled. Duration 140 ms by bot id=9276728383
+2026-12-22 15:22:05 | INFO     | aiogram.event | Update id=556676693 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 15:22:16 | INFO     | aiogram.event | Update id=556676694 is handled. Duration 156 ms by bot id=9276728383
+2026-12-22 15:22:21 | INFO     | aiogram.event | Update id=556676695 is handled. Duration 172 ms by bot id=9276728383
+2026-12-22 15:22:25 | INFO     | aiogram.event | Update id=556676696 is handled. Duration 235 ms by bot id=9276728383
+2026-12-22 15:43:29 | INFO     | gold_shop | GOLD_SHOP bot ishga tushmoqda (@gold_shop_uzz_bot)...
+2026-12-22 15:43:29 | INFO     | aiogram.dispatcher | Start polling
+2026-12-22 15:43:29 | INFO     | aiogram.dispatcher | Run polling for bot @gold_shop_uzz_bot id=9276728383 - 'GOLD_SHOP'
+2026-12-22 15:43:30 | INFO     | aiogram.event | Update id=556676699 is not handled. Duration 15 ms by bot id=9276728383
+2026-12-22 15:43:30 | ERROR    | gold_shop.errors | Unhandled error during update processing: Telegram server says - Forbidden: bot was blocked by the user
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\middlewares\db_auth.py", line 90, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\handlers\start.py", line 36, in cmd_start
+    await message.answer(
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 244, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 138, in check_response
+    raise TelegramForbiddenError(method=method, message=description)
+aiogram.exceptions.TelegramForbiddenError: Telegram server says - Forbidden: bot was blocked by the user
+2026-12-22 15:43:30 | INFO     | aiogram.event | Update id=556676697 is handled. Duration 360 ms by bot id=9276728383
+2026-12-22 15:43:30 | ERROR    | gold_shop.errors | Unhandled error during update processing: Telegram server says - Forbidden: bot was blocked by the user
+Traceback (most recent call last):
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\middlewares\db_auth.py", line 90, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\handlers\start.py", line 36, in cmd_start
+    await message.answer(
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 244, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\.gemini\antigravity\scratch\GOLD_SHOP\.venv\Lib\site-packages\aiogram\client\session\base.py", line 138, in check_response
+    raise TelegramForbiddenError(method=method, message=description)
+aiogram.exceptions.TelegramForbiddenError: Telegram server says - Forbidden: bot was blocked by the user
+2026-12-22 15:43:30 | INFO     | aiogram.event | Update id=556676698 is handled. Duration 406 ms by bot id=9276728383
+2026-12-22 15:43:30 | INFO     | aiogram.event | Update id=556676700 is handled. Duration 436 ms by bot id=9276728383
+2026-12-22 15:43:30 | INFO     | aiogram.event | Update id=556676701 is handled. Duration 530 ms by bot id=9276728383
+2026-12-22 15:44:15 | INFO     | aiogram.event | Update id=556676702 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 15:44:44 | INFO     | aiogram.event | Update id=556676703 is handled. Duration 155 ms by bot id=9276728383
+2026-12-22 15:44:46 | INFO     | aiogram.event | Update id=556676704 is handled. Duration 157 ms by bot id=9276728383
+2026-12-22 15:44:49 | INFO     | aiogram.event | Update id=556676705 is handled. Duration 250 ms by bot id=9276728383
+2026-12-22 15:45:00 | INFO     | aiogram.event | Update id=556676706 is handled. Duration 532 ms by bot id=9276728383
+2026-12-22 15:45:02 | INFO     | aiogram.event | Update id=556676707 is handled. Duration 561 ms by bot id=9276728383
+2026-12-22 15:45:17 | INFO     | aiogram.event | Update id=556676708 is handled. Duration 328 ms by bot id=9276728383
+2026-12-22 15:45:23 | INFO     | aiogram.event | Update id=556676709 is handled. Duration 343 ms by bot id=9276728383
+2026-12-22 15:45:25 | INFO     | aiogram.event | Update id=556676710 is handled. Duration 312 ms by bot id=9276728383
+2026-12-22 15:45:29 | INFO     | aiogram.event | Update id=556676711 is handled. Duration 389 ms by bot id=9276728383
+2026-12-22 15:46:23 | INFO     | aiogram.event | Update id=556676713 is handled. Duration 391 ms by bot id=9276728383
+2026-12-22 15:46:23 | INFO     | aiogram.event | Update id=556676712 is handled. Duration 422 ms by bot id=9276728383
